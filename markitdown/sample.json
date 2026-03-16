@@ -1,0 +1,29 @@
+{
+  "project": "MarkItDown Test",
+  "version": "1.0",
+  "description": "Sample JSON file for testing MarkItDown conversion",
+  "features": [
+    {
+      "name": "PDF conversion",
+      "supported": true
+    },
+    {
+      "name": "DOCX conversion",
+      "supported": true
+    },
+    {
+      "name": "Image OCR",
+      "supported": true,
+      "requires": "markitdown-ocr plugin"
+    }
+  ],
+  "metadata": {
+    "created": "2026-03-16",
+    "author": "Test Generator",
+    "tags": [
+      "sample",
+      "test",
+      "markitdown"
+    ]
+  }
+}

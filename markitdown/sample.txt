@@ -1,0 +1,16 @@
+MarkItDown Plain Text Test
+==========================
+
+This is a plain text file for testing MarkItDown's text handling.
+
+Section 1: Basic Content
+-------------------------
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod 
+tempor incididunt ut labore et dolore magna aliqua.
+
+Section 2: Special Characters
+------------------------------
+Symbols: @#$%^&*() 
+Quotes: "double" and 'single'
+Dash types: - -- ---
+Math: 2 + 2 = 4, π ≈ 3.14159
